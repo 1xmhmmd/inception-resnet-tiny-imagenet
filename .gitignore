@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+Tiny-ImageNet/
+tiny-imagenet-200/
+tiny-imagenet-200.zip
+data/
+
+# Model checkpoints / experiment artifacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+# Local outputs
+results/run/
+*.log
+
+# Secrets / local configuration
+.env
+*.local

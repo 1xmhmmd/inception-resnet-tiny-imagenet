@@ -1,0 +1,4 @@
+-r requirements.txt
+ray[tune]>=2.9
+netron>=7.0
+torchsummary>=1.5

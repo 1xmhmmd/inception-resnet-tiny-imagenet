@@ -1,0 +1,26 @@
+model:
+  name: CustomInceptionResNet
+  num_blocks: 3
+  base_filters: 64
+  k3: 3
+  k5: 5
+  fc_arch: [1024, 512, 256]
+  use_bn: true
+  dropout: 0.2
+  num_classes: 200
+
+data:
+  image_size: 64
+  batch_size: 128
+  val_batch_size: 128
+  workers: 4
+  color_jitter: true
+
+training:
+  epochs: 30
+  optimizer: SGD
+  lr: 0.05
+  momentum: 0.9
+  weight_decay: 0.001
+  scheduler: cosine
+  early_stopping_patience: 5

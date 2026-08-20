@@ -1,0 +1,19 @@
+model:
+  name: CustomEfficientSE
+  dropout: 0.4
+  num_classes: 200
+
+data:
+  image_size: 64
+  batch_size: 128
+  val_batch_size: 128
+  workers: 4
+
+training:
+  epochs: 30
+  optimizer: SGD
+  lr: 0.05
+  momentum: 0.9
+  weight_decay: 0.0001
+  scheduler: cosine
+  early_stopping_patience: 5
